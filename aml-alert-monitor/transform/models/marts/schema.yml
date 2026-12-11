@@ -1,0 +1,20 @@
+version: 2
+models:
+  - name: fct_alert_anomalies
+    description: Daily alerts per scenario with a rolling 28-day baseline and a 3-standard-deviation band.
+    columns:
+      - name: anomaly_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["warming_up", "normal", "spike", "drop"]
+  - name: recon_customers
+    description: Source-to-target reconciliation of customer records.
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+      - name: recon_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["match", "missing_in_target", "duplicate_in_target", "risk_rating_mismatch"]
