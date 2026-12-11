@@ -1,7 +1,0 @@
-pandas
-numpy
-faker
-duckdb
-dbt-duckdb
-streamlit
-anthropic

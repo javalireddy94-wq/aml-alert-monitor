@@ -1,9 +1,0 @@
-version: 2
-sources:
-  - name: raw
-    schema: main
-    tables:
-      - name: raw_alerts
-      - name: raw_feed_log
-      - name: raw_customers_source
-      - name: raw_customers_target
