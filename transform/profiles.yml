@@ -1,0 +1,8 @@
+# Connects dbt to the local DuckDB file. No server or password needed.
+aml_alert_monitor:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/aml.duckdb
+      threads: 1
